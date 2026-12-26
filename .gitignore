@@ -1,0 +1,9 @@
+# local ignores - lichen-hunter
+__pycache__/
+.venv/
+*.pyc
+dist/
+.idea/
+*.swo
+coverage/
+*.log
