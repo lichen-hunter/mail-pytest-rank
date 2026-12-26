@@ -1,0 +1,1 @@
+Pulls email-header test timing reports from an HTTP endpoint, ranks slowest pytest cases, and renders a Markdown table. Exits cleanly on empty payloads.
